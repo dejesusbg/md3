@@ -80,4 +80,4 @@ Save this as `index.html`, and open it in your browser:
 
 [Open an issue](https://github.com/dejesusbg/md3/issues) if a component looks wrong or is missing.
 
-Made with md3: [notes](https://github.com/dejesusbg/notes) · [bulls and cows](https://github.com/dejesusbg/bulls-and-cows) · [acme](https://github.com/dejesusbg/acme-voting) · [MIT license](LICENSE)
+Made with md3: [notes](https://github.com/dejesusbg/notes) · [bulls and cows](https://github.com/dejesusbg/bulls-and-cows) · [acme](https://github.com/dejesusbg/acme) · [MIT license](LICENSE)
